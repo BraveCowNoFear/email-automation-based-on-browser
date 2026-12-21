@@ -94,4 +94,4 @@ Use $outlook-browser-email-automation to review recent Outlook mail and update c
 
 ## 许可证
 
-见 `LICENSE`。
+[MIT + NO CLAUDE (MITNC-1.0)](./LICENSE)
